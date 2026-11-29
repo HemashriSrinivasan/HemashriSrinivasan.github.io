@@ -1,37 +1,33 @@
-hi
-Here you go - shorter + formal:
+Got it - so details to Abhijeet, approval from Suresh.
 
-> Hi Dom / Cathy,
->
-> Please find attached the updated PO to Pay sample output files from PROD.
->
-> New columns added (highlighted in yellow):
-> 1. Local Currency - Column V
-> 2. PO Amount in Local Currency - Column X
-> 3. PO Description - Column T
->
-> Kindly review and confirm if any changes are required.
->
-> Thanks & Regards,
-> Hema
+Send like this:
 
+---
 
-Here is a clean version to send to Abhijit:
+*To:* Suresh
+*Cc:* Abhijeet Desai
+*Subject:* POML PO to Pay Report - Enhancements for AUS & PNG Entities
 
-> Hi Abhijit,
->
-> I have made changes to the POML PO to Pay report as per the requirement for AUS and PNG entities.
->
-> As per Swathi's email, I have created a separate template and also added a few columns and updated the query.
->
-> Please suggest how we can migrate this report, as this report is used globally in the DPW environment.
->
-> Should we create a separate folder and use it for AUS and PNG entities?
->
-> Thanks,
-> Hemashri
+Hi Suresh,
+Hi Abhijeet,
 
-*My suggestion for you:*
-Yes, don't touch the global report. Create a separate folder like `POML / AUS_PNG` and keep the new template + copy of the report there. That way global users are not impacted and AUS/PNG have their own version.
+As part of the business requirement, the business has requested a few enhancements to the existing *POML PO to Pay Report* for AUS and PNG entities.
 
-Want me to add the list of columns you added, so Abhijit understands clearly?
+The requested changes have been implemented. Kindly review the updates and provide your approval to migrate them to *Production*, as the business intends to use the updated report.
+
+*Changes Implemented:*
+
+1. New template added under the same report. Existing template is unchanged. No separate folder created, as suggested by Abhijeet.
+
+2. Prod copy taken and changes updated in the DM. Query updated to support AUS and PNG entities.
+
+3. Added new columns - Local Currency (Column V), PO Description (Column T), and PO Amount in Local Currency (Column X).
+
+Catalog files are attached for your reference.
+
+*Suresh* - Kindly provide your approval to proceed with the Production migration.
+
+Thank & Regards,
+Hemashri S
+Tech Consultant
+DPW FZE POML CORPORATE - CC
