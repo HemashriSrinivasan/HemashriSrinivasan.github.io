@@ -31,3 +31,29 @@ Thank & Regards,
 Hemashri S
 Tech Consultant
 DPW FZE POML CORPORATE - CC
+
+Here is the clear script - you can copy-paste this directly in Column G:
+
+---
+
+*Script:*
+
+1. Take the backup of Data Model and Report from below path:
+
+*Report Path:*
+Shared Folders/Custom/DPW/POML/Financials/Payables/ POML PO to Pay Report with COA and Project Details V1/PO to Pay AUS and PNG
+
+*Data Model Path:*
+Shared Folders/Custom/DPW/POML/Financials/Payables/Data Model/POML PO to Pay Report with COA and Project Details DM V1
+
+2. Replace the existing Data Model with the new updated Data Model attached - POML PO to Pay Report with COA and Project Details DM http://V1.xdmz
+
+3. Edit the Report and map the Data Model.
+
+4. Add only the new Template attached - PO to Pay AUS and http://PNG.xls in the Report level. Make the new Template Active and Online. Do NOT make it Default.
+
+*Note:* Existing template should remain as Default. Do not change / remove the existing template.
+
+---
+
+Want me to also make it shorter for the migration sheet?
