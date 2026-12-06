@@ -1,3 +1,56 @@
+Yes, got it. You are right.
+
+No separate Validate step. Validation happens automatically when you click Import.
+
+Here is the *final corrected 5.10*:
+
+---
+
+*5.10 Import Cost Correction Entry - When Incorrect Cost is Only Validated*
+
+*Prerequisites:*
+a. Ensure you have access to Manage Unprocessed Costs.
+b. Note down the wrong cost - Project Number, Expenditure Batch and Amount.
+
+*Navigation: Navigator > Projects > Costs > Manage Unprocessed Costs*
+
+*Procedure:*
+
+*1. Search the Wrong Cost*
+a. In this page, enter *Business Unit, Project Unit, Project Name, Project Number*.
+b. Enter *Expenditure Batch* and *Transaction Source = Oracle Fusion Projects*.
+c. Click *Search*.
+d. The wrong cost line will appear in *Search Results*.
+
+*2. Edit Directly in This Page*
+a. In Search Results, select the wrong cost line.
+b. Click the *Pencil (Edit) icon* in the toolbar.
+c. Change the wrong field directly - *Quantity, Raw Cost, Burdened Cost, Expenditure Item Date, Task*.
+   - Example: Change Raw Cost from 10,000 to 8,000
+d. Click *Save*.
+
+*3. Import Directly from This Page*
+a. Select the corrected line again.
+b. Click *Import Costs* button on the top right / toolbar.
+c. System will validate and import automatically. No separate Validate step needed.
+d. If there is an error, it will show in *Errors Exist* column. Fix it and click Import Costs again.
+
+*4. Verify*
+a. Go to Project > Costs and check total is now correct.
+
+*5. Note*
+a. No new batch needed.
+b. No Reversal line needed.
+c. No Excel Template needed. No separate Validation needed.
+
+---
+
+Is this final now?
+
+If yes, for *5.9 - Already Processed*, I will write it the same way - create reversal line using *+ (Create)* button on this same page, then Import Costs directly - no Excel, no separate Validate.
+
+
+
 Okay, simple version - same style as 5.8, but easy words:
 
 ---
