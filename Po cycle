@@ -1,59 +1,54 @@
-Got it - so details to Abhijeet, approval from Suresh.
-
-Send like this:
+Okay, simple version - same style as 5.8, but easy words:
 
 ---
 
-*To:* Suresh
-*Cc:* Abhijeet Desai
-*Subject:* POML PO to Pay Report - Enhancements for AUS & PNG Entities
+*5.9 Import Cost Correction Entry - When Initial Cost is Already Processed*
 
-Hi Suresh,
-Hi Abhijeet,
+*Prerequisites:*
+*System and Integration Setup*
+a. Ensure ADFdi add-in is installed in Excel.
+b. Ensure you have access to enter unprocessed costs.
 
-As part of the business requirement, the business has requested a few enhancements to the existing *POML PO to Pay Report* for AUS and PNG entities.
+*Project Setup in Oracle PPM*
+a. Ensure project, task and expenditure type are active.
+b. Confirm project is open for cost collection.
+c. Note down the wrong cost - Project, Task, Date, Amount and Batch Name.
 
-The requested changes have been implemented. Kindly review the updates and provide your approval to migrate them to *Production*, as the business intends to use the updated report.
+*Navigation: Navigator > Projects > Costs*
 
-*Changes Implemented:*
+*Procedure:*
 
-1. New template added under the same report. Existing template is unchanged. No separate folder created, as suggested by Abhijeet.
+*1. Navigate to Manage Unprocessed Costs*
+a. From Costs Overview page, open Tasks panel on right side.
+b. Under Capture section, select Manage Unprocessed Costs.
 
-2. Prod copy taken and changes updated in the DM. Query updated to support AUS and PNG entities.
+*2. Download the Spreadsheet Template*
+a. Click Create Unprocessed Cost drop-down on top right.
+b. Select Created or accounted and open the ADFdi Excel.
 
-3. Added new columns - Local Currency (Column V), PO Description (Column T), and PO Amount in Local Currency (Column X).
+*3. Connect Excel to Oracle Fusion*
+a. Select Business Unit, Source and Document (e.g., POML Cost Transaction).
+b. Keep Accrual Item as blank or No.
+c. Enter Raw Cost Debit Account as per Expenditure Type mapping.
+d. If Billing Project, enter "21390004" for Raw Cost Debit Account.
 
-Catalog files are attached for your reference.
+*4. Enter Correction Details*
+a. Create NEW Batch Name as `CORR_[Old Batch Name]`
+b. *Line 1 - Reversal:* Enter same Project, Task, Date, Type. Enter Quantity and Raw Cost in *Minus (-)*. Example: -10,000
+c. *Line 2 - Correct:* Enter same Project, Task, Date, Type. Enter correct Quantity and Raw Cost. Example: 8,000
+d. In Comment, write `CORRECTION - Reversal` and `CORRECTION - Correct`
 
-*Suresh* - Kindly provide your approval to proceed with the Production migration.
+*5. Submit and Process the Upload*
+a. Upload rows using ADFdi ribbon.
+b. In Manage Unprocessed Costs, search CORR Batch.
+c. If Status is Valid, select both lines and click *Process*.
+d. If Error, fix and upload again.
 
-Thank & Regards,
-Hemashri S
-Tech Consultant
-DPW FZE POML CORPORATE - CC
-
-Here is the clear script - you can copy-paste this directly in Column G:
-
----
-
-*Script:*
-
-1. Take the backup of Data Model and Report from below path:
-
-*Report Path:*
-Shared Folders/Custom/DPW/POML/Financials/Payables/ POML PO to Pay Report with COA and Project Details V1/PO to Pay AUS and PNG
-
-*Data Model Path:*
-Shared Folders/Custom/DPW/POML/Financials/Payables/Data Model/POML PO to Pay Report with COA and Project Details DM V1
-
-2. Replace the existing Data Model with the new updated Data Model attached - POML PO to Pay Report with COA and Project Details DM http://V1.xdmz
-
-3. Edit the Report and map the Data Model.
-
-4. Add only the new Template attached - PO to Pay AUS and http://PNG.xls in the Report level. Make the new Template Active and Online. Do NOT make it Default.
-
-*Note:* Existing template should remain as Default. Do not change / remove the existing template.
+*6. Verify*
+a. Go to Project > Costs and check total is now correct.
+b. If old cost had Accounting, run Distribute Costs and Create Accounting.
+c. Do not delete old batch. Keep it for audit.
 
 ---
 
-Want me to also make it shorter for the migration sheet?
+Is this simple enough to paste?
