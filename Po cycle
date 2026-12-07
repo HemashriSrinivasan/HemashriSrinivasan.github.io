@@ -1,3 +1,35 @@
+Here is the reply - you can copy-paste in Outlook and click Reply:
+
+---
+
+*Subject:* Re: Docking Project set up in 7606 & 7605
+
+Hi Dwaraka,
+
+Thank you for reviewing the document.
+
+I have updated the PPM_Phase2_POML_SOP_V1 document with the changes. I have now included the procedure for uploading the correction entry when the initial cost is loaded incorrectly.
+
+Changes included:
+
+5.9 - When Incorrect Cost is Already Processed and Imported
+
+5.10 - When Incorrect Cost is Only Validated
+
+Please let me know if any further changes are required.
+
+Thanks & Regards,
+Hemashri S
+
+---
+
+Want me to make it even shorter - just 2 lines - for a quick reply?
+
+
+
+
+
+
 Yes, got it. You are right.
 
 No separate Validate step. Validation happens automatically when you click Import.
